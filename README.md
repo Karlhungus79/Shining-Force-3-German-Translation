@@ -8,7 +8,7 @@ Version: 1.0 (26.12.2026)
 |---|---|---|
 | ![Titelbild Szenario 1](SF3_DE_1_Titel_320x224.png) | ![Titelbild Szenario 2](SF3_DE_7_Titel_Szenario_2_320x224.png) | ![Titelbild Szenario 3](SF3_DE_8_Titel_Szenario_3_320x224.png) |
 | ![Dialog in Szenario 2](SF3_DE_2_Dialog_320x224.png) | ![Kampf in Szenario 1](SF3_DE_3_Kampf_320x224.png) | ![Kampfkarte in Szenario 3](SF3_DE_4_Kampfkarte_320x224.png) |
-| ![Statusbildschirm](SF3_DE_5_Status_320x224.png) | ![Komfort-Menü](SF3_DE_6_Komfort_Menue_320x224.png) | |
+| ![Statusbildschirm](SF3_DE_5_Status_320x224.png) | ![Komfort-Menü](SF3_DE_6_Komfort_Menue_320x224.png) | ![Laden in Szenario 1](SF3_DE_9_Laden_320x224.png) |
 
 ---
 
