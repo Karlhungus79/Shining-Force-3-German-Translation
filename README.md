@@ -91,7 +91,7 @@ Expected result for Track 1:
 
 ### Notes
 
-- Tested in the [Ymir](https://github.com/StrikerX3/Ymir) emulator. Scenario 1 was also spot-checked on real hardware (Japanese Saturn with Pseudo Saturn Kai Lite, burned CD-R): dialogue, battle, quality-of-life features, saving and loading all work. Scenarios 2 and 3 have only been tested in the emulator so far.
+- Tested in the [Ymir](https://github.com/StrikerX3/Ymir) emulator, not on real Saturn hardware.
 - If the game freezes in Ymir after battle actions, the emulator settings are the cause, and the Japanese original is affected too. This works for me: SH-2 cache emulation on, CD read speed 4x, hardware acceleration off, VDP1 and VDP2 not threaded.
 - Found a mistake? Please report it by email to rgbretrogaming@protonmail.com, with a screenshot and, if possible, the place in the game.
 
@@ -194,7 +194,7 @@ Erwartetes Ergebnis für Track 1:
 
 ### Hinweise
 
-- Getestet im Emulator [Ymir](https://github.com/StrikerX3/Ymir). Szenario 1 wurde zusätzlich in Stichproben auf echter Hardware geprüft (japanischer Saturn mit Pseudo Saturn Kai Lite, gebrannte CD-R): Dialoge, Kampf, Komfort-Funktionen, Speichern und Laden funktionieren. Szenario 2 und 3 wurden bisher nur im Emulator getestet.
+- Getestet im Emulator [Ymir](https://github.com/StrikerX3/Ymir). Auf echter Saturn-Hardware wurde die Übersetzung nicht getestet.
 - Friert das Spiel in Ymir nach Kampfhandlungen ein, liegt das an den Einstellungen und betrifft auch das japanische Original. Bei mir läuft es so: SH-2-Cache-Emulation an, CD-Lesegeschwindigkeit 4x, Hardware-Beschleunigung aus, VDP1 und VDP2 nicht in eigenen Threads.
 - Fehler gefunden? Bitte mit Screenshot und möglichst der Stelle im Spiel als Email an rgbretrogaming@protonmail.com melden.
 
