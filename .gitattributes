@@ -1,0 +1,4 @@
+# Steuert den Inhalt der automatischen GitHub-Downloads (Source code): nur SF3_DE_Patch.zip
+*.png export-ignore
+README.md export-ignore
+.gitattributes export-ignore
