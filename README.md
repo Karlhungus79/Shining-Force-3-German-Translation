@@ -4,6 +4,10 @@
 
 Version: 1.0 (2026-12-26)
 
+[![Video zur deutschen Übersetzung / Video about the German translation](https://img.youtube.com/vi/FxRRq78VEG8/maxresdefault.jpg)](https://youtu.be/FxRRq78VEG8)
+
+Video (Deutsch / German): https://youtu.be/FxRRq78VEG8
+
 | | | |
 |---|---|---|
 | ![Titelbild Szenario 1](SF3_DE_1_Titel_320x224.png) | ![Titelbild Szenario 2](SF3_DE_7_Titel_Szenario_2_320x224.png) | ![Titelbild Szenario 3](SF3_DE_8_Titel_Szenario_3_320x224.png) |
